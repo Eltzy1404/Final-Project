@@ -1,0 +1,66 @@
+/* ==========================================================
+   ABOUT — khusus page/about.html
+   Isi: cerita, band statistik, misi & visi, nilai-nilai.
+   (banner halaman, judul tengah, dan CTA ada di inner.css)
+   ========================================================== */
+
+/* ---------- Story ---------- */
+.story-section { margin-top: 100px; }
+.story { display: flex; align-items: center; gap: 96px; }
+.story-img {
+  flex: none;
+  width: 560px;
+  height: 520px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #d9c9b8 0%, #8f98a6 55%, #4b5058 100%);
+  box-shadow: 0 8px 30px rgba(14, 21, 53, .08);
+}
+.story-img img { width: 100%; height: 100%; object-fit: cover; }
+.story-body .h2 { margin-top: 25px; }
+.story-body p { margin-top: 16px; max-width: 560px; font-size: 18px; line-height: 28px; }
+.story-body .h2 + p { margin-top: 20px; }
+.story-body .btn-sm { margin-top: 32px; }
+
+/* ---------- Stat band ---------- */
+.stat-band {
+  display: flex;
+  justify-content: space-between;
+  padding: 48px 80px;
+  border-radius: 24px;
+  background: var(--card);
+}
+
+/* ---------- Mission & vision ---------- */
+.mv { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.mv-card { padding: 40px; border-radius: 20px; background: var(--card); }
+.mv-card .svc-ico { background: #fff; }
+.mv-card h3 { margin-top: 24px; font-size: 24px; line-height: 30px; font-weight: 500; }
+.mv-card p { margin-top: 12px; max-width: 520px; font-size: 18px; line-height: 28px; }
+
+/* ---------- Values ---------- */
+.val-grid { margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.val {
+  padding: 29px 20px 32px;
+  border: 1px solid #eef2f5;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(14, 21, 53, .04);
+}
+.val h3 { margin-top: 22px; font-size: 20px; line-height: 26px; font-weight: 500; }
+.val p { margin-top: 12px; font-size: 14px; line-height: 20px; }
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+@media (max-width: 1200px) {
+  .story { flex-direction: column; align-items: flex-start; gap: 40px; }
+  .story-img { width: 100%; height: 380px; }
+  .stat-band { flex-wrap: wrap; gap: 32px; padding: 40px; }
+  .mv { grid-template-columns: 1fr; }
+  .val-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .val-grid { grid-template-columns: 1fr; }
+}

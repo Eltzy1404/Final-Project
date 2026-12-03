@@ -1,0 +1,104 @@
+/* ==========================================================
+   SERVICE — khusus page/service.html
+   Isi: daftar layanan, alur kerja, FAQ.
+   (banner halaman, judul tengah, dan CTA ada di inner.css)
+   ========================================================== */
+
+.svc-intro { margin-top: 100px; }
+
+/* ---------- Daftar layanan ---------- */
+.svc-list { margin-top: 56px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+.svc-card {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border: 1px solid #eef2f5;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 2px 14px rgba(14, 21, 53, .04);
+}
+.svc-card .svc-ico { width: 56px; height: 56px; border-radius: 14px; }
+.svc-card h3 { margin-top: 24px; font-size: 26px; line-height: 32px; font-weight: 500; }
+.svc-card > p { margin-top: 12px; font-size: 17px; line-height: 26px; }
+.feat { margin: 24px 0 32px; display: flex; flex-direction: column; gap: 12px; }
+.feat li { display: flex; align-items: center; gap: 12px; font-size: 16px; line-height: 24px; }
+.feat .tick {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.svc-card .go {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.svc-card .go:hover { text-decoration: underline; }
+
+/* ---------- Alur kerja ---------- */
+.flow { list-style: none; margin-top: 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.flow li { padding-top: 28px; border-top: 2px solid var(--ink); }
+.flow .no {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+.flow h3 { margin-top: 24px; font-size: 22px; line-height: 28px; font-weight: 500; }
+.flow p { margin-top: 10px; font-size: 15px; line-height: 23px; }
+
+/* ---------- FAQ ---------- */
+.faq { margin: 56px auto 0; max-width: 860px; display: flex; flex-direction: column; gap: 16px; }
+.faq details { border-radius: 16px; background: var(--card); }
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 28px;
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: "+";
+  flex: none;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 400;
+  color: var(--blue);
+}
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 28px 24px; font-size: 16px; line-height: 26px; }
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+@media (max-width: 1200px) {
+  .svc-intro { margin-top: 80px; }
+  .flow { grid-template-columns: repeat(2, 1fr); gap: 40px 30px; }
+}
+
+@media (max-width: 760px) {
+  .svc-list, .flow { grid-template-columns: 1fr; }
+  .svc-card { padding: 28px 24px; }
+  .faq summary { padding: 20px; font-size: 16px; }
+  .faq details p { padding: 0 20px 20px; }
+}

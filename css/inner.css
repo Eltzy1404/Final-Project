@@ -1,0 +1,51 @@
+/* ==========================================================
+   INNER — dipakai semua halaman dalam (about, service, news, review)
+   Isi: banner halaman + breadcrumb, jarak section, judul tengah,
+   banner CTA.
+   Urutan load: base.css → inner.css → css halaman itu sendiri.
+   ========================================================== */
+
+.gap-md { margin-top: 120px; }
+.footer-page { margin-top: 120px; }
+
+/* ---------- Banner halaman ---------- */
+.page-hero { height: 520px; }
+.page-hero .hero-body { margin-top: 90px; }
+.page-hero h1 { font-size: 64px; line-height: 76px; }
+.crumbs { margin-top: 14px !important; font-size: 16px !important; line-height: 24px; opacity: .85; }
+.crumbs a:hover { text-decoration: underline; }
+
+/* ---------- Judul section di tengah ---------- */
+.center-head { text-align: center; }
+.center-head .chip { margin: 0 auto; }
+.center-head .h2 { margin-top: 25px; }
+.center-head p { margin: 16px auto 0; max-width: 640px; font-size: 18px; line-height: 28px; }
+
+/* ---------- CTA ---------- */
+.cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 64px;
+  border-radius: 28px;
+  background: var(--blue);
+  color: #fff;
+}
+.cta h2 { font-size: 40px; line-height: 51px; font-weight: 500; letter-spacing: -0.01em; }
+.cta p { margin-top: 10px; font-size: 18px; line-height: 26px; color: #e3f2fa; }
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+@media (max-width: 1200px) {
+  .gap-md, .footer-page { margin-top: 80px; }
+  .page-hero { height: auto; padding-bottom: 80px; }
+  .page-hero h1 { font-size: 48px; line-height: 1.2; }
+  .cta { flex-direction: column; align-items: flex-start; padding: 40px; }
+}
+
+@media (max-width: 760px) {
+  .page-hero h1 { font-size: 36px; }
+  .cta h2 { font-size: 30px; line-height: 1.25; }
+}
